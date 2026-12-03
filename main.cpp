@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void midpoint_value() {
-    int a = 14, b = 30;
-    int mid = (a + b) / 2;
-    (void)mid;
-}
-
 void digit_sum() {
     int n = 9081;
     int total = 0;
@@ -38,15 +32,16 @@ void fibonacci_sum() {
 }
 
 extern "C" int sable_crescent();
-extern "C" void radiant_ember();
-extern "C" void lunar_harbor();
+extern "C" void lucid_compass();
+extern "C" void calm_thorn();
+extern "C" void vivid_canyon();
 
 int main() {
-    midpoint_value();
     digit_sum();
     alternate_sum();
     fibonacci_sum();
-    radiant_ember();
-    lunar_harbor();
+    lucid_compass();
+    calm_thorn();
+    vivid_canyon();
     return sable_crescent();
 }
